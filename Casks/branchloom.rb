@@ -1,6 +1,6 @@
 cask "branchloom" do
-  version "20261125.201442"
-  sha256 "f0b0cdf81bcc74cd36ffc9d2587a267962dc45bcce22409c24b20c35cb1f6cb2"
+  version "20261206.150531"
+  sha256 "d37f5fc1904dbe92cce925ce1d1e680229ec4eda4b36e55b3ac5dc579af63fd7"
 
   url "https://github.com/klcodanr/branchloom/releases/download/v#{version}/Branchloom-#{version}.dmg"
   name "Branchloom"
